@@ -1,128 +1,136 @@
-﻿# Drapeo
+﻿<div align="center" id="top">
 
-> **Your Windows desktop, dressed up.**  
-> Drapeo swaps the Windows taskbar for a top bar, a Dynamic Island, a dock, and a new Start menu — with multiple visual styles to pick from.
+# Drapeo
 
-🌐 **Website & Download:** [drapeo.kaizky.workers.dev](https://drapeo.kaizky.workers.dev/)
+**Your Windows desktop, dressed up.**
 
-<p align="center">
-  <img src="preview/h-intro.webp" alt="Drapeo desktop with top bar, Dynamic Island, dashboard, and dock" width="100%">
-</p>
+<img src="https://img.shields.io/badge/Windows_10%2F11-1a1a1a?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
+<img src="https://img.shields.io/badge/Rust-1a1a1a?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/C%23_%2F_WPF-1a1a1a?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / WPF">
+<a href="https://drapeo.kaizky.workers.dev/download"><img src="https://img.shields.io/badge/Download_Free-f0d98c?style=for-the-badge&logoColor=1a1a1a&labelColor=f0d98c&color=f0d98c" alt="Download Free"></a>
 
----
+<br><br>
 
-## What You Get
+<img src="preview/h-intro.webp" alt="Drapeo desktop with top bar, Dynamic Island, dashboard, and dock" width="90%">
 
-Every part of Drapeo can be switched on or off independently. Only want the dock? Disable the rest. Uninstalling brings back the normal Windows taskbar.
+<br><br>
 
-| Parts | Looks | Panels |
-| :--- | :--- | :--- |
-| Top bar | Material | Calendar and notes |
-| Dynamic Island | Arcade | Tasks and focus timer |
-| Dock | Windows 11 | Clipboard history |
-| Start menu | Neo | Wallpaper picker |
-| Dashboard | Nothing | Volume, Wi-Fi, battery |
-| Alt+Tab switcher | Matte | Power menu |
-| | Liquid Glass | |
+A customizable desktop shell for Windows — top bar, Dynamic Island, dock, Start menu, dashboard, and everyday panels in **7 visual styles**.
+
+<br>
 
 ---
 
-## Visual Styles
+### Gallery
 
-Pick a look in Settings and switch between **Light** and **Dark** modes:
+<div align="left">
 
-| Style | Feel |
-| :--- | :--- |
-| **Material** | Soft and round — takes its colours from your wallpaper. |
-| **Arcade** | Pixel font and chunky boxes for fun setups. |
-| **Windows 11** | Rounded and quiet, with Mica effect support. |
-| **Neo** | Thick outlines, monospace font, and flat colour. Loud on purpose. |
-| **Nothing** | Black, white, and one red accent for dark minimal desks. |
-| **Matte** | Dark and flat. Nothing shiny. |
-| **Liquid Glass** | See-through panels (clear or tinted) that pick up your wallpaper. |
+Take a look around. Open any dropdown to see how each piece looks.
 
-<p align="center">
-  <img src="preview/l-mat.webp" alt="Material look" width="48%">
-  <img src="preview/l-w11.webp" alt="Windows 11 look" width="48%">
-</p>
-<p align="center">
-  <img src="preview/l-neo.webp" alt="Neo look" width="48%">
-  <img src="preview/l-nothing.webp" alt="Nothing look" width="48%">
-</p>
-<p align="center">
-  <img src="preview/l-matte.webp" alt="Matte look" width="48%">
-  <img src="preview/l-glass.webp" alt="Liquid Glass look" width="48%">
-</p>
-<p align="center">
-  <img src="preview/l-arc.webp" alt="Arcade look" width="48%">
-</p>
+<details>
+<summary><b>Looks (7 styles, Light & Dark)</b></summary>
+<br>
 
----
+<p align="center"><img src="preview/l-mat.webp" width="85%"><br><sub><b>Material</b> — Soft and round. Takes its colours from your wallpaper.</sub></p>
+<p align="center"><img src="preview/l-arc.webp" width="85%"><br><sub><b>Arcade</b> — Pixel font and chunky boxes for fun setups.</sub></p>
+<p align="center"><img src="preview/l-w11.webp" width="85%"><br><sub><b>Windows 11</b> — Rounded and quiet, with Mica effect support.</sub></p>
+<p align="center"><img src="preview/l-neo.webp" width="85%"><br><sub><b>Neo</b> — Thick outlines, monospace font, and flat colour. Loud on purpose.</sub></p>
+<p align="center"><img src="preview/l-nothing.webp" width="85%"><br><sub><b>Nothing</b> — Black, white, and one red accent for dark minimal desks.</sub></p>
+<p align="center"><img src="preview/l-matte.webp" width="85%"><br><sub><b>Matte</b> — Dark and flat. Nothing shiny.</sub></p>
+<p align="center"><img src="preview/l-glass.webp" width="85%"><br><sub><b>Liquid Glass</b> — See-through panels (clear or tinted) that pick up your wallpaper.</sub></p>
 
-## Built-in Applets & Features
+</details>
 
-- **Dynamic Island** — Shows what's playing with album art and a wave visualizer, plus volume, timers, and alerts.
-- **Full-Screen Lyrics** — Open the island for synced full-screen lyrics.
-- **Dashboard (`Win + A`)** — Clock, weather, music controls, quick actions (colour picker, night light, recycle bin, clean memory), and CPU/RAM/disk meters.
-- **Start Menu (`Win`)** — Three layouts with instant search for apps, files, and settings.
-- **Tasks & Focus Timer (`Win + T`)** — Built-in to-do list paired with a Pomodoro focus timer.
-- **Calendar (`Win + C`)** — Clock, monthly calendar with notes on any day, and weather forecast.
-- **Clipboard History (`Win + V`)** — Keeps copied text, links, and images searchable.
-- **Volume Mixer** — Per-app volume sliders and quick output device switching.
-- **Wallpaper Picker (`Win + W`)** — Pick a wallpaper and Drapeo adapts its accent colours automatically.
-- **Notifications (`Win + N`)** — Alerts drop in cleanly under the tray.
+<details>
+<summary><b>Dynamic Island & Lyrics</b></summary>
+<br>
 
-<p align="center">
-  <img src="preview/s-island.webp" alt="Dynamic Island" width="48%">
-  <img src="preview/s-lyrics.webp" alt="Full-screen lyrics" width="48%">
-</p>
-<p align="center">
-  <img src="preview/s-dashboard.webp" alt="Dashboard" width="48%">
-  <img src="preview/s-start.webp" alt="Start menu" width="48%">
-</p>
-<p align="center">
-  <img src="preview/s-tasks.webp" alt="Tasks and focus timer" width="48%">
-  <img src="preview/s-calendar.webp" alt="Calendar and weather" width="48%">
-</p>
-<p align="center">
-  <img src="preview/s-clipboard.webp" alt="Clipboard history" width="48%">
-  <img src="preview/s-volume.webp" alt="Volume mixer" width="48%">
-</p>
+<p align="center"><img src="preview/s-island.webp" width="85%"><br><sub>Music card with album art, wave visualizer, timers, volume, and alerts</sub></p>
+<p align="center"><img src="preview/s-lyrics.webp" width="85%"><br><sub>Full-screen synced lyrics view</sub></p>
 
----
+</details>
 
-## Keyboard Shortcuts
+<details>
+<summary><b>Dashboard & Quick Actions</b></summary>
+<br>
 
-Hold `Win` — the rest is one key away:
+<p align="center"><img src="preview/s-dashboard.webp" width="85%"><br><sub>Dashboard (<code>Win+A</code>) — Clock, weather, music, and CPU/RAM/disk meters</sub></p>
+<p align="center"><img src="preview/s-actions.webp" width="85%"><br><sub>Quick actions — Colour picker, night light, recycle bin, clean memory, and more</sub></p>
 
-| Shortcut | Opens |
-| :--- | :--- |
-| `Win` | Start menu |
-| `Win + A` | Dashboard |
-| `Win + S` | Search |
-| `Win + C` | Clock and calendar |
-| `Win + T` | Tasks and focus timer |
-| `Win + V` | Clipboard history |
-| `Win + W` | Wallpaper picker |
-| `Win + X` | Power menu |
-| `Win + N` | Notifications |
-| `Win + Shift + K` | Settings Hub |
-| `Alt + Tab` | Window switcher |
+</details>
+
+<details>
+<summary><b>Start Menu & Search</b></summary>
+<br>
+
+<p align="center"><img src="preview/s-start.webp" width="85%"><br><sub>Start menu (<code>Win</code>) — Pinned and recent apps</sub></p>
+<p align="center"><img src="preview/s-compact.webp" width="85%"><br><sub>Compact Start menu layout</sub></p>
+<p align="center"><img src="preview/k-search.webp" width="85%"><br><sub>Instant search (<code>Win+S</code>) for apps, files, and settings</sub></p>
+
+</details>
+
+<details>
+<summary><b>Panels</b></summary>
+<br>
+
+<p align="center"><img src="preview/s-tasks.webp" width="85%"><br><sub>Tasks & focus timer (<code>Win+T</code>)</sub></p>
+<p align="center"><img src="preview/s-calendar.webp" width="85%"><br><sub>Clock, calendar with day notes, and weather (<code>Win+C</code>)</sub></p>
+<p align="center"><img src="preview/s-clipboard.webp" width="85%"><br><sub>Clipboard history (<code>Win+V</code>) — Keeps text, links, and images</sub></p>
+<p align="center"><img src="preview/s-volume.webp" width="85%"><br><sub>Per-app volume mixer & output device switcher</sub></p>
+<p align="center"><img src="preview/s-notify.webp" width="85%"><br><sub>Notifications (<code>Win+N</code>) — Alerts drop in under the tray</sub></p>
+<p align="center"><img src="preview/k-wallpaper.webp" width="85%"><br><sub>Wallpaper picker (<code>Win+W</code>) — Colours follow your pick</sub></p>
+<p align="center"><img src="preview/k-power.webp" width="85%"><br><sub>Power menu (<code>Win+X</code>)</sub></p>
+
+</details>
+
+<details>
+<summary><b>Settings Hub</b></summary>
+<br>
+
+<p align="center"><img src="preview/hub-new.webp" width="85%"><br><sub>One hub (<code>Win+Shift+K</code>) to switch looks, light/dark mode, island, dock, and shortcuts</sub></p>
+<p align="center"><img src="preview/setup-new.webp" width="85%"><br><sub>60-day free trial with every feature unlocked</sub></p>
+
+</details>
+
+</div>
+
+<br>
 
 ---
 
-## Settings Hub
+### Download & Trial
 
-Pick a look, switch light or dark, and tune the island, dock, and shortcuts from one place:
+<div align="left">
 
-<p align="center">
-  <img src="preview/hub-new.webp" alt="Drapeo Settings Hub Look page" width="90%">
-</p>
+Every part can be enabled or disabled on its own. Only want the dock? Switch the rest off. Uninstalling brings back the normal Windows taskbar.
 
----
-
-## Try It Free
-
-- **60 days free** with every feature — no card required.
+- **60 days free** with every feature, no card required.
 - One-time purchase after the trial (**no subscription**).
-- Download at **[drapeo.kaizky.workers.dev/download](https://drapeo.kaizky.workers.dev/download)**.
+- Download from **[drapeo.kaizky.workers.dev](https://drapeo.kaizky.workers.dev/download)**.
+
+</div>
+
+<br>
+
+---
+
+### Shortcuts
+
+Hold `Win` — the rest is one key away.
+
+| Keys | Opens | Keys | Opens |
+| :--- | :--- | :--- | :--- |
+| `Win` | Start menu | `Win + V` | Clipboard history |
+| `Win + A` | Dashboard | `Win + W` | Wallpaper picker |
+| `Win + S` | Search | `Win + X` | Power menu |
+| `Win + C` | Clock and calendar | `Win + N` | Notifications |
+| `Win + T` | Tasks and focus timer | `Win + Shift + K` | Settings Hub |
+| `Alt + Tab` | Window switcher | | |
+
+<br>
+
+---
+
+<sub>made for Windows · <a href="https://drapeo.kaizky.workers.dev/">website</a> · <a href="#top">back to top</a></sub>
+
+</div>
