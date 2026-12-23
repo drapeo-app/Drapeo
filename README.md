@@ -6,8 +6,7 @@
 
 <img src="https://img.shields.io/badge/Windows_10%2F11-1a1a1a?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
 <img src="https://img.shields.io/badge/Rust-1a1a1a?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/C%23_%2F_WPF-1a1a1a?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / WPF">
-<a href="https://drapeo.kaizky.workers.dev/download"><img src="https://img.shields.io/badge/Download_Free-f0d98c?style=for-the-badge&logoColor=1a1a1a&labelColor=f0d98c&color=f0d98c" alt="Download Free"></a>
+<a href="https://github.com/drapeo-app/Drapeo/raw/main/DrapeoSetup.exe"><img src="https://img.shields.io/badge/Download_Free-f0d98c?style=for-the-badge&logoColor=1a1a1a&labelColor=f0d98c&color=f0d98c" alt="Download Free"></a>
 
 <br><br>
 
@@ -63,7 +62,7 @@ Take a look around. Open any dropdown to see how each piece looks.
 <summary><b>Start Menu & Search</b></summary>
 <br>
 
-<p align="center"><img src="preview/s-start.webp" width="85%"><br><sub>Start menu (<code>Win</code>) — Pinned and recent apps</sub></p>
+<p align="center"><img src="preview/s-start.webp" width="85%"><br><sub>Start menu (<code>Win</code>) — Pinned and recent apps, in four layouts</sub></p>
 <p align="center"><img src="preview/s-compact.webp" width="85%"><br><sub>Compact Start menu layout</sub></p>
 <p align="center"><img src="preview/k-search.webp" width="85%"><br><sub>Instant search (<code>Win+S</code>) for apps, files, and settings</sub></p>
 
@@ -87,8 +86,8 @@ Take a look around. Open any dropdown to see how each piece looks.
 <summary><b>Settings Hub</b></summary>
 <br>
 
-<p align="center"><img src="preview/hub-new.webp" width="85%"><br><sub>One hub (<code>Win+Shift+K</code>) to switch looks, light/dark mode, island, dock, and shortcuts</sub></p>
-<p align="center"><img src="preview/setup-new.webp" width="85%"><br><sub>60-day free trial with every feature unlocked</sub></p>
+<p align="center"><img src="preview/hub-new.webp" width="85%"><br><sub>One hub (<code>Win+,</code>) to switch looks, light/dark mode, island, dock, and shortcuts</sub></p>
+<p align="center"><img src="preview/setup-new.webp" width="85%"><br><sub>30-day free trial with every feature unlocked</sub></p>
 
 </details>
 
@@ -104,9 +103,11 @@ Take a look around. Open any dropdown to see how each piece looks.
 
 Every part can be enabled or disabled on its own. Only want the dock? Switch the rest off. Uninstalling brings back the normal Windows taskbar.
 
-- **60 days free** with every feature, no card required.
+- **30 days free** with every feature, no card required.
 - One-time purchase after the trial (**no subscription**).
-- Download from **[drapeo.kaizky.workers.dev](https://drapeo.kaizky.workers.dev/download)**.
+- Download **[DrapeoSetup.exe](https://github.com/drapeo-app/Drapeo/raw/main/DrapeoSetup.exe)** and run it. It installs only for your account, so no administrator rights are needed.
+- Check for new versions in Settings > About.
+- To remove it, use Installed apps in Windows. You can keep your settings for next time.
 
 </div>
 
@@ -124,7 +125,7 @@ Hold `Win` — the rest is one key away.
 | `Win + A` | Dashboard | `Win + W` | Wallpaper picker |
 | `Win + S` | Search | `Win + X` | Power menu |
 | `Win + C` | Clock and calendar | `Win + N` | Notifications |
-| `Win + T` | Tasks and focus timer | `Win + Shift + K` | Settings Hub |
+| `Win + T` | Tasks and focus timer | `Win + ,` | Settings Hub |
 | `Alt + Tab` | Window switcher | | |
 
 <br>
