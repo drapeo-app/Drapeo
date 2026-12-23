@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/Windows_10%2F11-1a1a1a?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
 <img src="https://img.shields.io/badge/Rust-1a1a1a?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-<a href="https://github.com/drapeo-app/Drapeo/raw/main/DrapeoSetup.exe"><img src="https://img.shields.io/badge/Download_Free-f0d98c?style=for-the-badge&logoColor=1a1a1a&labelColor=f0d98c&color=f0d98c" alt="Download Free"></a>
+<a href="https://github.com/drapeo-app/Drapeo/releases/latest/download/DrapeoSetup.exe"><img src="https://img.shields.io/badge/Download_Free-f0d98c?style=for-the-badge&logoColor=1a1a1a&labelColor=f0d98c&color=f0d98c" alt="Download Free"></a>
 
 <br><br>
 
@@ -105,7 +105,7 @@ Every part can be enabled or disabled on its own. Only want the dock? Switch the
 
 - **30 days free** with every feature, no card required.
 - One-time purchase after the trial (**no subscription**).
-- Download **[DrapeoSetup.exe](https://github.com/drapeo-app/Drapeo/raw/main/DrapeoSetup.exe)** and run it. It installs only for your account, so no administrator rights are needed.
+- Download **[DrapeoSetup.exe](https://github.com/drapeo-app/Drapeo/releases/latest/download/DrapeoSetup.exe)** and run it. It installs only for your account, so no administrator rights are needed.
 - Check for new versions in Settings > About.
 - To remove it, use Installed apps in Windows. You can keep your settings for next time.
 
