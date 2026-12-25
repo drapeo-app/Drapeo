@@ -14,7 +14,7 @@
 
 <br><br>
 
-A customizable desktop shell for Windows — top bar, Dynamic Island, dock, Start menu, dashboard, and everyday panels in **7 visual styles**.
+A customizable desktop shell for Windows — top bar, Dynamic Island, dock, Start menu, dashboard, **full-screen Kinetic lyrics**, and everyday panels in **7 visual styles**.
 
 <br>
 
@@ -40,12 +40,12 @@ Take a look around. Open any dropdown to see how each piece looks.
 
 </details>
 
-<details>
-<summary><b>Dynamic Island & Lyrics</b></summary>
+<details open>
+<summary><b>Kinetic Lyrics & Dynamic Island (New in 1.0.2)</b></summary>
 <br>
 
-<p align="center"><img src="preview/s-island.webp" width="85%"><br><sub>Music card with album art, wave visualizer, timers, volume, and alerts</sub></p>
-<p align="center"><img src="preview/s-lyrics.webp" width="85%"><br><sub>Full-screen synced lyrics view</sub></p>
+<p align="center"><img src="preview/s-lyrics.webp" width="85%"><br><sub><b>Kinetic lyrics</b> — Full-screen animated lyrics and visualizer tinted from your song's album art</sub></p>
+<p align="center"><img src="preview/s-island.webp" width="85%"><br><sub>Dynamic Island — Music card with album art, wave visualizer, timers, volume, and alerts</sub></p>
 
 </details>
 
